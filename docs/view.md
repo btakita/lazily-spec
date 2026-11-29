@@ -143,6 +143,20 @@ asserts:
 `chart` in a fixture is the chart's active leaves (sorted), or null when the
 document has no chart.
 
+Each fixture installs one view and dispatches its steps in order on that
+instance. A step addresses a node by its document id and passes a semantic
+event and its optional value. Compare the signals, resolved expressions,
+chart leaves, and that dispatch's effect trace after each step. In
+`field_change.json`, a `change` event updates the caption. An unhandled
+`submit` preserves that state and produces an empty trace. A second `change`
+clears the field and hides the caption.
+
+A host test can drive the same interaction through native input and compare
+the resolved values with the host-independent replay. The host test also
+checks how that host maps its native input to semantic events. An in-memory
+adapter can exercise the mapping without a window. This testing pattern was
+inspired by [Effect UI's test host and Scene tests](https://ui.effect.website/#testing).
+
 Conformance does not assert pixels, focus, IME, caret, gestures, list
 virtualization, the accessibility tree, or a host patch list. A host library
 may separately assert its own patch list (text, attribute, children, semantic

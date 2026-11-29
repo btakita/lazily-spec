@@ -74,6 +74,32 @@
       },
       "trace": [{"op": "set", "signal": "name", "value": "Lin"}],
       "chart": null
+    },
+    {
+      "node": "input",
+      "event": "submit",
+      "value": null,
+      "signals": {"name": "Lin", "ok": false},
+      "expressions": {
+        "input.disabled": false,
+        "caption.hidden": false,
+        "caption.text": "Lin"
+      },
+      "trace": [],
+      "chart": null
+    },
+    {
+      "node": "input",
+      "event": "change",
+      "value": "  ",
+      "signals": {"name": "", "ok": false},
+      "expressions": {
+        "input.disabled": false,
+        "caption.hidden": true,
+        "caption.text": ""
+      },
+      "trace": [{"op": "set", "signal": "name", "value": ""}],
+      "chart": null
     }
   ]
 }

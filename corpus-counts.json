@@ -477,7 +477,7 @@
     "view/field_change.json": {
       "layout": 3,
       "trace": 0,
-      "steps": 1
+      "steps": 3
     },
     "view/malformed_rejected.json": {
       "cases": 14
